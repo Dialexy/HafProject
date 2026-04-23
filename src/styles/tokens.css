@@ -1,0 +1,17 @@
+:root {
+  --green: #1D9E75;
+  --green-light: #E1F5EE;
+  --green-dark: #085041;
+  --amber: #EF9F27;
+  --amber-light: #FAEEDA;
+  --amber-dark: #633806;
+  --teal: #0F6E56;
+  --coral: #D85A30;
+  --coral-light: #FAECE7;
+  --text: #1a1a1a;
+  --muted: #555;
+  --bg: #FAFAF8;
+  --white: #fff;
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+}

@@ -1,0 +1,11 @@
+.banner {
+  background: var(--amber-light);
+  padding: 0.6rem 2rem;
+  text-align: center;
+}
+
+.banner p {
+  font-size: 13px;
+  color: var(--amber-dark);
+  line-height: 1.6;
+}

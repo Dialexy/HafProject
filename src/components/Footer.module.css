@@ -1,0 +1,27 @@
+.footer {
+  background: #04342c;
+  padding: 2rem 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--serif);
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1rem;
+}
+
+.note {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .footer {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+    padding: 2rem;
+  }
+}

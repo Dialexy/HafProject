@@ -1,0 +1,214 @@
+.section {
+  padding: 6rem 4rem;
+  background: #fff;
+}
+
+.label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  color: var(--text);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.intro {
+  color: var(--muted);
+  font-size: 1.05rem;
+  max-width: 680px;
+  line-height: 1.8;
+  margin-bottom: 3rem;
+}
+
+.timetableWrapper {
+  overflow-x: auto;
+}
+
+.timetable {
+  border: 1px solid #e8e8e0;
+  border-radius: 16px;
+  overflow: hidden;
+  min-width: 600px;
+}
+
+.timetableHeader {
+  display: grid;
+  grid-template-columns: 110px repeat(5, 1fr);
+  background: var(--green);
+}
+
+.timetableHeader > div {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 14px 12px;
+  text-align: center;
+}
+
+.timetableRow {
+  display: grid;
+  grid-template-columns: 110px repeat(5, 1fr);
+  border-top: 1px solid #e8e8e0;
+}
+
+.timetableRow:nth-child(even) {
+  background: #fafaf8;
+}
+
+.timetableTime {
+  font-size: 12px;
+  color: var(--muted);
+  padding: 14px 12px;
+  font-weight: 500;
+  border-right: 1px solid #e8e8e0;
+  display: flex;
+  align-items: center;
+}
+
+.timetableCell {
+  padding: 10px 8px;
+  text-align: center;
+  font-size: 12.5px;
+  border-right: 1px solid #f0f0e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timetableCell:last-child {
+  border-right: none;
+}
+
+.cellSport {
+  background: #e1f5ee;
+  color: var(--green-dark);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  width: 100%;
+  text-align: center;
+}
+
+.cellIt {
+  background: var(--amber-light);
+  color: var(--amber-dark);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  width: 100%;
+  text-align: center;
+}
+
+.cellSocial {
+  background: #fbeaf0;
+  color: #72243e;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  width: 100%;
+  text-align: center;
+}
+
+.cellFood {
+  background: var(--coral-light);
+  color: #4a1b0c;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  width: 100%;
+  text-align: center;
+}
+
+.activityCards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.activityCard {
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.sport {
+  background: var(--green-light);
+  border: 1px solid #9fe1cb;
+}
+
+.it {
+  background: var(--amber-light);
+  border: 1px solid #fac775;
+}
+
+.activityTitle {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.sport .activityTitle {
+  color: var(--green-dark);
+}
+
+.it .activityTitle {
+  color: var(--amber-dark);
+}
+
+.activitySubtitle {
+  font-size: 14px;
+  margin-bottom: 1rem;
+}
+
+.sport .activitySubtitle {
+  color: #085041;
+}
+
+.it .activitySubtitle {
+  color: #633806;
+}
+
+.activityList {
+  list-style: none;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.activityList li {
+  color: var(--muted);
+}
+
+.sport .activityList li::before {
+  content: '→ ';
+  color: var(--green);
+}
+
+.it .activityList li::before {
+  content: '→ ';
+  color: var(--amber);
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 4rem 2rem;
+  }
+
+  .activityCards {
+    grid-template-columns: 1fr;
+  }
+}
