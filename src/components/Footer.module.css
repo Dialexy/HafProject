@@ -1,9 +1,17 @@
 .footer {
   background: #04342c;
-  padding: 2rem 4rem;
+  padding: 2rem 4rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.top {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
 }
 
 .logo {
@@ -17,11 +25,34 @@
   font-size: 13px;
 }
 
+.team {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 13px;
+}
+
+.refs {
+  list-style: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.refs li {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.3);
+  font-style: italic;
+  line-height: 1.6;
+}
+
 @media (max-width: 900px) {
   .footer {
-    flex-direction: column;
-    gap: 0.5rem;
-    text-align: center;
     padding: 2rem;
+  }
+
+  .top {
+    flex-direction: column;
+    text-align: center;
   }
 }

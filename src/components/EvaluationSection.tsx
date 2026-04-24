@@ -1,5 +1,5 @@
 import { type JSX } from 'react'
-import { evaluationCards } from '../data/content'
+import { evaluationCards, evaluationIntro } from '../data/content'
 import styles from './EvaluationSection.module.css'
 
 const icons: JSX.Element[] = [
@@ -26,10 +26,7 @@ export default function EvaluationSection(): JSX.Element {
     <section className={styles.section} id="evaluation">
       <div className={styles.label}>Evaluation Plan</div>
       <h2 className={styles.title}>How we&apos;ll know it&apos;s working</h2>
-      <p className={styles.intro}>
-        Good intentions aren&apos;t enough. We want to be able to show — with real evidence — that
-        the programme is making a difference. Here&apos;s how we plan to do that.
-      </p>
+      <p className={styles.intro}>{evaluationIntro}</p>
       <div className={styles.grid}>
         {evaluationCards.map((card, i) => (
           <div key={card.title} className={styles.card}>

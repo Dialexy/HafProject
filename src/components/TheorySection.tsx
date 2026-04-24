@@ -1,5 +1,5 @@
 import { type JSX } from 'react'
-import { theoryCards } from '../data/content'
+import { theoryCards, theoryIntro } from '../data/content'
 import styles from './TheorySection.module.css'
 
 export default function TheorySection(): JSX.Element {
@@ -7,11 +7,7 @@ export default function TheorySection(): JSX.Element {
     <section className={styles.section} id="theory">
       <div className={styles.label}>Psychological Foundations</div>
       <h2 className={styles.title}>The thinking behind it</h2>
-      <p className={styles.intro}>
-        Active Minds isn&apos;t just a club — it&apos;s built around real psychology. Every session
-        is shaped by research into how children learn, what motivates them, and what helps them grow
-        up feeling confident and settled.
-      </p>
+      {theoryIntro && <p className={styles.intro}>{theoryIntro}</p>}
       <div className={styles.grid}>
         {theoryCards.map((card) => (
           <div key={card.title} className={styles.card}>

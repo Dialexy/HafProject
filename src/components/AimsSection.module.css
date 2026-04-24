@@ -1,0 +1,46 @@
+.section {
+  background: var(--green-light);
+  padding: 3rem 4rem;
+  border-bottom: 1px solid #c5e8da;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-width: 960px;
+}
+
+.aimLabel,
+.objLabel {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 0.5rem;
+}
+
+.aimText {
+  font-size: 15px;
+  color: var(--green-dark);
+  line-height: 1.75;
+}
+
+.list {
+  padding-left: 1.2rem;
+  font-size: 14px;
+  color: var(--green-dark);
+  line-height: 2;
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 2.5rem 2rem;
+  }
+
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

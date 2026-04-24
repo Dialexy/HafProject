@@ -10,7 +10,6 @@ export interface HeroStat {
 }
 
 export interface ProblemCard {
-  icon: string
   title: string
   body: string
 }
@@ -55,9 +54,26 @@ export interface EvaluationCard {
   body: string
 }
 
-export interface FooterLine {
+export interface AimsData {
+  aim: string
+  objectives: string[]
+}
+
+export interface FundingData {
+  sources: string[]
+  partnerships: string[]
+}
+
+export interface ConclusionData {
+  intro: string
+  points: string[]
+}
+
+export interface Reference {
   text: string
 }
+
+// ─── Nav ────────────────────────────────────────────────────────────────────
 
 export const navLinks: NavLink[] = [
   { label: 'About', href: '#about' },
@@ -69,6 +85,11 @@ export const navLinks: NavLink[] = [
   { label: 'Contact', href: '#contact' },
 ]
 
+// ─── Hero ────────────────────────────────────────────────────────────────────
+
+// TODO: add hero description. Original slide intro was split across team members; no single paragraph was written
+export const heroDescription = ''
+
 export const heroStats: HeroStat[] = [
   { number: '4–18', label: 'Ages: primary & secondary school' },
   { number: '5×', label: 'Sessions per week', accent: true },
@@ -76,77 +97,85 @@ export const heroStats: HeroStat[] = [
   { number: 'Free', label: 'For all eligible children' },
 ]
 
+// ─── Aims & Objectives ───────────────────────────────────────────────────────
+
+export const aimsData: AimsData = {
+  aim: 'To enhance the wellbeing, development and accessibility to activities during school holidays for young children, within a reasonable cost to ensure healthy eating and fun.',
+  objectives: [
+    'Provide one nutritious meal alongside healthy snacks',
+    'Have children engage with group activities',
+    'Encourage children to participate in something new, and make new friends whilst doing so',
+  ],
+}
+
+// ─── Problem ─────────────────────────────────────────────────────────────────
+
+// TODO: add problem section intro paragraph
+export const problemIntro = ''
+
 export const problemCards: ProblemCard[] = [
   {
-    icon: '🏃',
-    title: 'Not enough exercise',
-    body: 'Plenty of kids just aren\'t moving enough. Without access to clubs or sports facilities, doing nothing becomes the norm — and that takes a real toll on both physical and mental health.',
+    title: 'Resolving holiday hunger',
+    body: "When school's out, a lot of children from low-income families simply go without the meals they'd normally rely on. Every Active Minds session includes a nutritious meal or snack, because no child should have to learn or play on an empty stomach.",
   },
   {
-    icon: '💻',
-    title: 'Left behind digitally',
-    body: 'Not every family has a laptop or reliable internet at home. Children who don\'t pick up basic IT skills are already at a disadvantage before they even sit their GCSEs.',
+    title: 'Accessible, active and free activities',
+    body: "For plenty of families, paid-for clubs just aren't an option. Every session at Active Minds is completely free, so cost is never what stands between a child and something good.",
   },
   {
-    icon: '🤝',
-    title: 'Time spent alone',
-    body: 'After-school hours can be lonely, particularly for children whose parents work long shifts. Without somewhere to go, friendships don\'t develop the way they should.',
+    title: 'Cost barriers',
+    body: "Most after-school activities come with a bill that not every family can foot. At Active Minds, there's nothing to pay: no fees, no kit to buy, no hidden costs.",
   },
   {
-    icon: '🧠',
-    title: 'Poor mental health',
-    body: 'Anxiety and low self-esteem are on the rise in young people, and they tend to hit hardest in areas where money is tight. Feeling overlooked doesn\'t help.',
+    title: 'Supporting well-being and development',
+    body: 'Kids from tougher backgrounds are more likely to carry anxiety and self-doubt into everyday life. Active Minds gives them a safe, familiar space to grow, make friends, and start to feel genuinely good about who they are.',
   },
   {
-    icon: '🍎',
-    title: 'Going hungry',
-    body: 'Some children arrive at after-school clubs not having eaten properly since breakfast. A decent snack isn\'t a luxury — it makes a real difference to how well kids can focus and join in.',
+    title: 'Reducing inequality',
+    body: "Some children start with a lot less than others, and that gap doesn't close on its own. Active Minds works to level things out, giving children from lower-income families the same access to activities, food, and support that others take for granted.",
   },
   {
-    icon: '👨‍👩‍👦',
-    title: 'Nowhere safe to be',
-    body: 'Parents working until 6pm need to know their children are somewhere safe and looked after. Good after-school provision matters — but it\'s often hard to find in lower-income areas.',
+    title: 'Providing safe and fun activities',
+    body: 'Gymnastics, cheerleading, football, dance, exercises, musical instruments, drawing, baking, and so much more!',
   },
 ]
 
+// ─── Theory ──────────────────────────────────────────────────────────────────
+
+// TODO: add theory section intro paragraph
+export const theoryIntro = ''
+
 export const theoryCards: TheoryCard[] = [
   {
-    title: 'Social Learning Theory',
-    theorist: 'Bandura, 1977',
-    body: 'Children pick up behaviours by watching the people around them. Having positive coaches and older peers as role models makes a genuine difference to how kids carry themselves — in the session and beyond it.',
-    bullets: ['Coaches as role models', 'Learning from peers', 'Encouraging positive behaviour'],
+    title: "Maslow's Hierarchy of Needs",
+    theorist: 'Maslow, 1943',
+    body: 'Children need basic needs met first (food, safety) before they can focus on development.',
+    bullets: [
+      'Active Minds HAF provides meals and a safe environment, supporting learning, confidence, and wellbeing',
+    ],
   },
   {
     title: 'Self-Determination Theory',
-    theorist: 'Deci & Ryan, 1985',
-    body: 'Children are far more motivated when they have some say in what they do, feel they\'re getting better at something, and feel part of a group. The programme is deliberately structured around all three.',
-    bullets: ['Choice of activity → autonomy', 'Getting better at skills → competence', 'Being part of the group → belonging'],
+    theorist: 'Ryan and Deci, 2000',
+    body: 'Wellbeing is supported through choice and social connection.',
+    bullets: [
+      'A choice of activities, skill-building, and making friends in the programme helps meet these needs',
+    ],
   },
   {
-    title: 'Maslow\'s Hierarchy of Needs',
-    theorist: 'Maslow, 1943',
-    body: 'Children can\'t concentrate or enjoy themselves if they\'re hungry or feel unsafe. The snack and the welcoming environment sort that out first — then everything else can follow.',
-    bullets: ['Food & safe space → basic needs met', 'Group sessions → sense of belonging', 'Achieving things → self-esteem'],
-  },
-  {
-    title: 'Physical Activity & Mental Health',
-    theorist: 'Research consensus',
-    body: 'The link between regular exercise and better mental health in children is well established. Movement lifts mood, reduces anxiety, and helps kids sleep better and concentrate more at school.',
-    bullets: ['Lower stress levels', 'Better mood day-to-day', 'Improved sleep and focus'],
-  },
-  {
-    title: 'Operant Conditioning',
-    theorist: 'Skinner, 1938',
-    body: 'When children are recognised for doing well — through badges, certificates, or just a word of encouragement — they\'re more likely to keep showing up and trying hard. Simple, but it works.',
-    bullets: ['Achievement badges', 'End-of-term certificates', 'Praise from coaches'],
-  },
-  {
-    title: 'Digital Inclusion & Cognitive Development',
-    theorist: 'Vygotsky & modern research',
-    body: 'Children who grow up without IT skills are at a real disadvantage. The IT club gives them hands-on experience with technology in a supported setting — building confidence as well as practical ability.',
-    bullets: ['Learning with support (scaffolding)', 'Practical digital skills', 'Real projects, real outcomes'],
+    title: 'Social Learning Theory',
+    theorist: 'Bandura and Walters, 1977',
+    body: 'Children learn behaviours through observing and imitating others.',
+    bullets: [
+      'Positive role models (staff) and group activities encourage healthy behaviours and social skills',
+    ],
   },
 ]
+
+// ─── Programme ───────────────────────────────────────────────────────────────
+
+// TODO: add programme section intro paragraph
+export const programmeIntro = ''
 
 export const timetableRows: TimetableRow[] = [
   {
@@ -195,90 +224,122 @@ export const activityCards: ActivityCard[] = [
   {
     title: 'Physical Activities',
     subtitle: 'Getting kids moving, working together, and building real confidence in what their bodies can do.',
-    items: ['Gymnastics', 'Dance', 'Football', 'Cheerleading', 'Warm-ups and cool-downs every session'],
+    items: ['Gymnastics', 'Dance', 'Football', 'Cheerleading'],
     variant: 'sport',
   },
   {
     title: 'Other Activities',
-    subtitle: 'Something for everyone — whether they\'re into making things, baking, or getting to grips with computers.',
-    items: ['IT Club', 'Baking', 'Arts and crafts', 'End-of-term celebration and showcase', 'Healthy snack every day'],
+    subtitle: "Something for everyone, whether they're into making things, baking, or getting to grips with computers.",
+    items: ['IT club', 'Baking', 'Arts and crafts'],
     variant: 'it',
   },
 ]
 
+// ─── Eligibility ─────────────────────────────────────────────────────────────
+
 export const eligibilityLeft: EligibilityItem[] = [
   { text: 'Your child is aged 4–18 and in full-time education in England' },
-  { text: 'Your family receives Free School Meals (FSM) — this is the main eligibility criterion under the HAF scheme' },
+  { text: 'Your family receives Free School Meals (FSM); this is the primary criterion under the HAF scheme' },
   { text: 'You receive Universal Credit, Income Support, or another qualifying means-tested benefit' },
-  { text: 'Your child has an Education, Health and Care (EHC) plan — additional support can be arranged' },
+  { text: 'Your child has an Education, Health and Care (EHC) plan; additional support can be arranged' },
   { text: 'You live within the local authority area covered by the programme' },
 ]
 
 export const eligibilityRight: EligibilityItem[] = [
-  { text: 'Proof of Free School Meals eligibility — your school can confirm this if you\'re unsure' },
-  { text: 'A completed registration form with your child\'s date of birth and any relevant medical or dietary needs' },
+  { text: "Proof of Free School Meals eligibility (your child's school can confirm this)" },
+  { text: "A completed registration form with your child's date of birth and any medical or dietary needs" },
   { text: 'Emergency contact details for a parent or carer' },
   { text: 'Parental consent for participation and any photographs taken at sessions' },
 ]
 
 export const eligibilityNote =
-  'Not sure if you qualify? Just get in touch — we\'d much rather have a quick conversation than see a child miss out. In some cases, discretionary places are available for children who don\'t meet the FSM criteria but would benefit from the programme. We\'ll always try to find a way to help.'
+  "Not sure if you qualify? Just get in touch; we'd much rather have a quick conversation than see a child miss out. Discretionary places are available in some cases."
+
+// ─── Outcomes ────────────────────────────────────────────────────────────────
+
+export const outcomesIntro =
+  "The expected outcomes of the HAF programme can be seen in both the short and long term, particularly in relation to children's emotional wellbeing and future opportunities."
 
 export const shortTermOutcomes: string[] = [
-  'Children arriving in better moods and leaving happier',
-  'More enthusiasm for trying new things',
-  'Better friendships and fewer fallings-out',
-  'Growing confidence in sport and basic IT',
-  'A reliable meal and a safe place every afternoon',
+  'In the short term, participation in activities, access to nutritious food, and regular physical exercise help to improve their health, and boost mood through movement, which is closely linked to better mental wellbeing.',
+  'Reduce stress and increase overall engagement, allowing children to feel more positive, focused and involved.',
 ]
 
 export const longTermOutcomes: string[] = [
-  'Young people who believe in themselves and what they\'re capable of',
-  'Better attendance and engagement at school',
-  'Less risk of getting into trouble during unsupervised hours',
-  'IT skills that genuinely open doors later in life',
-  'A stronger sense of belonging in their community',
+  'Over the longer term, these consistent experiences contribute to building higher self-esteem, stronger social skills and greater confidence in their abilities.',
+  'As a result, children are better equipped to engage in education, form positive relationships, and access wider opportunities in life, supporting healthier and more successful futures.',
 ]
 
 export const appliedCards: AppliedCard[] = [
   {
-    label: 'Reward and recognition',
-    body: 'Badges and certificates give children something tangible to work towards — and a reason to come back.',
+    label: 'Reward systems → Behaviour',
+    body: 'Children receive praise, rewards, and recognition for participation and positive behaviour. This encourages engagement and reinforces good behaviour through observation and motivation. (Linked to Social Learning Theory and Self-Determination Theory.)',
   },
   {
-    label: 'Working together',
-    body: 'Group activities help children learn how to communicate, compromise, and support each other naturally.',
+    label: 'Group work → Social development',
+    body: 'Team sports and group activities promote interaction and cooperation. Children learn social skills by observing others and working together. (Linked to Social Learning Theory.)',
   },
   {
-    label: 'Building confidence',
-    body: 'Getting visibly better at something — whether that\'s a cartwheel or coding — does a lot for how a child sees themselves.',
-  },
-  {
-    label: 'Having good role models',
-    body: 'Children take cues from the adults and older young people around them. The right environment makes that work in their favour.',
+    label: 'Skill-building → Confidence',
+    body: 'Activities like sports, IT, and creative tasks help children develop new skills. This builds confidence and self-esteem, supporting overall wellbeing. (Linked to Self-Determination Theory and Maslow\'s Hierarchy of Needs.)',
   },
 ]
+
+// ─── Funding ─────────────────────────────────────────────────────────────────
+
+export const fundingData: FundingData = {
+  sources: [
+    'HAF funding via Liverpool City Council',
+    'Grants: National Lottery Community Fund',
+    'Charity funding: BBC Children in Need',
+  ],
+  partnerships: [
+    'Local schools: venues and advertising',
+    'Local businesses: food/equipment donations',
+  ],
+}
+
+// ─── Evaluation ──────────────────────────────────────────────────────────────
+
+export const evaluationIntro = 'How will we measure success?'
 
 export const evaluationCards: EvaluationCard[] = [
   {
-    title: 'Wellbeing surveys',
-    body: 'Children fill in a short questionnaire at the start and end of term. We use the Warwick–Edinburgh scale to track mood, confidence, and anxiety over time.',
+    title: 'Surveys (before and after)',
+    body: 'Pro: Provides statements of ways to improve, what could be done and what was enjoyed by pupils. Con: Reliability of data; may answer based on expected answers, leading to dishonest feedback.',
   },
   {
-    title: 'Attendance records',
-    body: 'We take a register every session. If children keep coming back week after week, that tells us a lot about whether the programme is actually working for them.',
+    title: 'Feedback',
+    body: 'Pro: Face-to-face feedback is more personal and direct. Con: Children may still give expected answers rather than honest ones.',
   },
   {
-    title: 'Feedback from families',
-    body: 'We ask children, parents, and carers what they think — regularly, not just at the end. If something isn\'t working, we want to know early enough to fix it.',
-  },
-  {
-    title: 'Staff observations',
-    body: 'Our staff keep notes on how children are getting on — how they interact, whether they\'re settling in, and any changes in behaviour over the course of the term.',
+    title: 'Attendance',
+    body: 'Pro: An increase or stable attendance indicates a good experience with the programme. Con: A decline could indicate the programme is not working for certain children.',
   },
 ]
 
+// ─── Conclusion ──────────────────────────────────────────────────────────────
+
+export const conclusionData: ConclusionData = {
+  intro: 'Psychological theories help explain how the HAF programme reduces inequalities in food access and opportunities while supporting children\'s wellbeing and development.',
+  points: [
+    'Self-Determination Theory (Ryan and Deci, 2000) highlights the importance of autonomy, competence, and relatedness, which are developed through positive activities and friendships.',
+    "Maslow's Hierarchy of Needs (Maslow, 1943) shows that basic needs like food and safety must be met before children can learn effectively, which HAF supports through meals and a safe environment.",
+    'Social Learning Theory (Bandura and Walters, 1977) explains how children learn through observing others, which can be supported by group activities and role models in the programme.',
+    'Overall, HAF promotes emotional wellbeing, development, and better future opportunities.',
+  ],
+}
+
+// ─── Footer ──────────────────────────────────────────────────────────────────
+
 export const footerLines: string[] = [
   'Active Minds HAF Programme',
-  'University project — Psychology & Wellbeing Initiative',
+  'University project: Psychology & Wellbeing Initiative',
+  'Jaymee-Lea Thomas, Isla Field, Holly Beale, Libby Whitehead',
+]
+
+export const references: Reference[] = [
+  { text: 'Bandura, A., & Walters, R. H. (1977). Social learning theory (Vol. 1, pp. 33–52). Englewood Cliffs, NJ: Prentice-Hall.' },
+  { text: 'Maslow, A. H. (1943). A theory of human motivation. Psychological Review, 50(4), 370.' },
+  { text: 'Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68.' },
 ]

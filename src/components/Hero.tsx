@@ -1,5 +1,5 @@
 import { type JSX } from 'react'
-import { heroStats } from '../data/content'
+import { heroStats, heroDescription } from '../data/content'
 import styles from './Hero.module.css'
 
 export default function Hero(): JSX.Element {
@@ -10,11 +10,7 @@ export default function Hero(): JSX.Element {
         <h1 className={styles.heading}>
           After-school activities that <em className={styles.em}>matter</em>
         </h1>
-        <p className={styles.desc}>
-          Active Minds is a free after-school programme for children and young people aged 4–18
-          from low-income families. We run sport, arts, and IT sessions every weekday — giving kids
-          somewhere safe to go, something fun to do, and people around them who actually care.
-        </p>
+        <p className={styles.desc}>{heroDescription}</p>
         <div className={styles.cta}>
           <a href="#programme" className={styles.btnPrimary}>See the Programme</a>
           <a href="#theory" className={styles.btnOutline}>The Psychology</a>

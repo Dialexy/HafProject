@@ -55,12 +55,12 @@ export default function ContactSection(): JSX.Element {
             <div className={styles.label}>Get Involved</div>
             <h2 className={styles.title}>Ready to make a difference?</h2>
             <p className={styles.desc}>
-                Whether you&apos;d like to enrol a child, volunteer as a coach, or partner with us — we&apos;d love to hear from you.
+                Whether you&apos;d like to enrol a child, volunteer as a coach, or partner with us, we&apos;d love to hear from you.
             </p>
 
             {submitted ? (
                 <div className={styles.success}>
-                    Message sent — thank you! We&apos;ll be in touch soon.
+                    Message sent. Thank you! We&apos;ll be in touch soon.
                 </div>
             ) : (
                 <form className={styles.form} onSubmit={handleSubmit} noValidate>

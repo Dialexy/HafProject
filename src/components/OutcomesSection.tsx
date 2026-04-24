@@ -1,5 +1,5 @@
 import { type JSX } from 'react'
-import { shortTermOutcomes, longTermOutcomes, appliedCards } from '../data/content'
+import { shortTermOutcomes, longTermOutcomes, appliedCards, outcomesIntro } from '../data/content'
 import styles from './OutcomesSection.module.css'
 
 export default function OutcomesSection(): JSX.Element {
@@ -7,11 +7,7 @@ export default function OutcomesSection(): JSX.Element {
     <section className={styles.section} id="outcomes">
       <div className={styles.label}>Expected Outcomes</div>
       <h2 className={styles.title}>What we hope to see</h2>
-      <p className={styles.intro}>
-        We&apos;re not just filling time between school and home. The aim is for children to leave
-        the programme noticeably better off — more confident, more connected, and better set up for
-        whatever comes next.
-      </p>
+      <p className={styles.intro}>{outcomesIntro}</p>
 
       <div className={styles.grid}>
         <div className={styles.group}>

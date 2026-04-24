@@ -1,5 +1,5 @@
 import { type JSX } from 'react'
-import { timetableRows, activityCards, type CellType } from '../data/content'
+import { timetableRows, activityCards, programmeIntro, type CellType } from '../data/content'
 import styles from './ProgrammeSection.module.css'
 
 const cellClassMap: Record<CellType, string> = {
@@ -14,11 +14,7 @@ export default function ProgrammeSection(): JSX.Element {
     <section className={styles.section} id="programme">
       <div className={styles.label}>The Programme</div>
       <h2 className={styles.title}>What we get up to</h2>
-      <p className={styles.intro}>
-        Sessions run Monday to Friday, 3pm–6pm. Every day starts with food, moves into an activity,
-        and winds down with free social time before home. It&apos;s the same routine each day so
-        kids know what to expect.
-      </p>
+      {programmeIntro && <p className={styles.intro}>{programmeIntro}</p>}
 
       <div className={styles.timetableWrapper}>
         <div className={styles.timetable}>

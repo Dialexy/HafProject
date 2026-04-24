@@ -20,7 +20,7 @@ export default function EligibilitySection(): JSX.Element {
 
       <div className={styles.grid}>
         <div className={styles.box}>
-          <h3 className={styles.boxTitle}>✔ You&apos;re eligible if…</h3>
+          <h3 className={styles.boxTitle}>You&apos;re eligible if…</h3>
           {eligibilityLeft.map((item) => (
             <div key={item.text} className={styles.item}>
               <div className={styles.tickWrap}>
@@ -32,7 +32,7 @@ export default function EligibilitySection(): JSX.Element {
         </div>
 
         <div className={styles.box}>
-          <h3 className={styles.boxTitle}>📋 What you&apos;ll need to provide</h3>
+          <h3 className={styles.boxTitle}>What you&apos;ll need to provide</h3>
           {eligibilityRight.map((item) => (
             <div key={item.text} className={styles.item}>
               <div className={styles.tickWrap}>
